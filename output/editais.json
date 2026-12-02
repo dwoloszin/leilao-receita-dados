@@ -1,5 +1,5 @@
 {
-  "agora": "2026-12-01 06:16",
+  "agora": "2026-12-02 06:14",
   "situacoes": [
     {
       "situacao": 2,
@@ -112,13 +112,13 @@
       ]
     },
     {
-      "situacao": 8,
-      "editaisEstaoLimitados": false,
+      "situacao": 15,
+      "editaisEstaoLimitados": true,
       "lista": [
         {
           "edital": "0517800/000005/2026",
           "edle": "517800/5/2026",
-          "codigoSituacao": 8,
+          "codigoSituacao": 15,
           "permitePF": true,
           "tipo": "1",
           "uaNm": "SALVADOR",
@@ -128,17 +128,11 @@
           "dataFimPropostas": "2026-11-24 21:00",
           "dataAberturaLances": "2026-11-25 11:00",
           "lotes": 36
-        }
-      ]
-    },
-    {
-      "situacao": 9,
-      "editaisEstaoLimitados": false,
-      "lista": [
+        },
         {
           "edital": "0800100/000015/2026",
           "edle": "800100/15/2026",
-          "codigoSituacao": 9,
+          "codigoSituacao": 15,
           "permitePF": true,
           "tipo": "1",
           "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 8ª REGIÃO FISCAL",
@@ -148,13 +142,7 @@
           "dataFimPropostas": "2026-11-23 21:00",
           "dataAberturaLances": "2026-11-24 10:00",
           "lotes": 300
-        }
-      ]
-    },
-    {
-      "situacao": 15,
-      "editaisEstaoLimitados": true,
-      "lista": [
+        },
         {
           "edital": "0600100/000006/2026",
           "edle": "600100/6/2026",
