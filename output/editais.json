@@ -1,5 +1,5 @@
 {
-  "agora": "2026-12-03 06:14",
+  "agora": "2026-12-04 06:11",
   "situacoes": [
     {
       "situacao": 2,
@@ -1330,20 +1330,6 @@
           "dataFimPropostas": "2026-02-23 18:00",
           "dataAberturaLances": "2026-02-24 10:00",
           "lotes": 61
-        },
-        {
-          "edital": "0800100/000010/2025",
-          "edle": "800100/10/2025",
-          "codigoSituacao": 12,
-          "permitePF": false,
-          "tipo": "1",
-          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 8ª REGIÃO FISCAL",
-          "orgao": "RFB",
-          "cidade": "SÃO PAULO",
-          "dataInicioPropostas": "2026-01-05 08:00",
-          "dataFimPropostas": "2026-01-07 18:00",
-          "dataAberturaLances": "2026-01-08 10:00",
-          "lotes": 14
         }
       ]
     },
