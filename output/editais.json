@@ -1,5 +1,5 @@
 {
-  "agora": "2026-12-04 06:11",
+  "agora": "2026-12-05 06:09",
   "situacoes": [
     {
       "situacao": 2,
@@ -92,13 +92,13 @@
       ]
     },
     {
-      "situacao": 3,
+      "situacao": 4,
       "editaisEstaoLimitados": false,
       "lista": [
         {
           "edital": "0317900/000004/2026",
           "edle": "317900/4/2026",
-          "codigoSituacao": 3,
+          "codigoSituacao": 4,
           "permitePF": true,
           "tipo": "1",
           "uaNm": "FORTALEZA",
@@ -480,20 +480,6 @@
           "lotes": 269
         },
         {
-          "edital": "0600100/000004/2026",
-          "edle": "600100/4/2026",
-          "codigoSituacao": 15,
-          "permitePF": true,
-          "tipo": "1",
-          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 6ª REGIÃO FISCAL",
-          "orgao": "RFB",
-          "cidade": "BELO HORIZONTE",
-          "dataInicioPropostas": "2026-09-08 08:00",
-          "dataFimPropostas": "2026-09-10 21:00",
-          "dataAberturaLances": "2026-09-11 10:00",
-          "lotes": 79
-        },
-        {
           "edital": "0700100/000011/2026",
           "edle": "700100/11/2026",
           "codigoSituacao": 15,
@@ -520,20 +506,6 @@
           "dataFimPropostas": "2026-08-28 18:00",
           "dataAberturaLances": "2026-08-31 14:00",
           "lotes": 190
-        },
-        {
-          "edital": "0900100/000009/2026",
-          "edle": "900100/9/2026",
-          "codigoSituacao": 15,
-          "permitePF": true,
-          "tipo": "1",
-          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 9ª REGIÃO FISCAL",
-          "orgao": "RFB",
-          "cidade": "CURITIBA",
-          "dataInicioPropostas": "2026-08-17 08:00",
-          "dataFimPropostas": "2026-08-24 21:00",
-          "dataAberturaLances": "2026-08-25 10:00",
-          "lotes": 178
         },
         {
           "edital": "0517800/000004/2026",
@@ -920,6 +892,20 @@
           "lotes": 1
         },
         {
+          "edital": "0900100/000009/2026",
+          "edle": "900100/9/2026",
+          "codigoSituacao": 11,
+          "permitePF": true,
+          "tipo": "1",
+          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 9ª REGIÃO FISCAL",
+          "orgao": "RFB",
+          "cidade": "CURITIBA",
+          "dataInicioPropostas": "2026-08-17 08:00",
+          "dataFimPropostas": "2026-08-24 21:00",
+          "dataAberturaLances": "2026-08-25 10:00",
+          "lotes": 178
+        },
+        {
           "edital": "0200100/000001/2026",
           "edle": "200100/1/2026",
           "codigoSituacao": 11,
@@ -1050,6 +1036,20 @@
           "dataFimPropostas": "2026-09-30 21:00",
           "dataAberturaLances": "2026-10-01 10:00",
           "lotes": 12
+        },
+        {
+          "edital": "0600100/000004/2026",
+          "edle": "600100/4/2026",
+          "codigoSituacao": 12,
+          "permitePF": true,
+          "tipo": "1",
+          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 6ª REGIÃO FISCAL",
+          "orgao": "RFB",
+          "cidade": "BELO HORIZONTE",
+          "dataInicioPropostas": "2026-09-08 08:00",
+          "dataFimPropostas": "2026-09-10 21:00",
+          "dataAberturaLances": "2026-09-11 10:00",
+          "lotes": 79
         },
         {
           "edital": "0717700/000002/2026",

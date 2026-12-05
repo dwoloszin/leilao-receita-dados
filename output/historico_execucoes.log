@@ -91,3 +91,4 @@
 {"quando": "2026-12-02T09:16:04+00:00", "editais": {"novo": 0, "atualizado": 2, "sem_mudanca": 93}, "lotes": {"novo": 1865, "atualizado": 88, "sem_mudanca": 10378, "erro": 1926}}
 {"quando": "2026-12-03T09:16:04+00:00", "editais": {"novo": 0, "atualizado": 0, "sem_mudanca": 95}, "lotes": {"novo": 1865, "atualizado": 61, "sem_mudanca": 10405, "erro": 1926}}
 {"quando": "2026-12-04T09:12:53+00:00", "editais": {"novo": 0, "atualizado": 0, "sem_mudanca": 94}, "lotes": {"novo": 1861, "atualizado": 61, "sem_mudanca": 10395, "erro": 1922}}
+{"quando": "2026-12-05T09:11:55+00:00", "editais": {"novo": 0, "atualizado": 3, "sem_mudanca": 91}, "lotes": {"novo": 1861, "atualizado": 653, "sem_mudanca": 9803, "erro": 1975}}
