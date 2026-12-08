@@ -1,5 +1,5 @@
 {
-  "agora": "2026-12-07 06:14",
+  "agora": "2026-12-08 06:11",
   "situacoes": [
     {
       "situacao": 2,
@@ -74,11 +74,17 @@
           "dataFimPropostas": "2026-12-14 18:00",
           "dataAberturaLances": "2026-12-15 10:00",
           "lotes": 1
-        },
+        }
+      ]
+    },
+    {
+      "situacao": 3,
+      "editaisEstaoLimitados": false,
+      "lista": [
         {
           "edital": "0700100/000014/2026",
           "edle": "700100/14/2026",
-          "codigoSituacao": 2,
+          "codigoSituacao": 3,
           "permitePF": false,
           "tipo": "1",
           "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
@@ -92,13 +98,13 @@
       ]
     },
     {
-      "situacao": 4,
+      "situacao": 8,
       "editaisEstaoLimitados": false,
       "lista": [
         {
           "edital": "0317900/000004/2026",
           "edle": "317900/4/2026",
-          "codigoSituacao": 4,
+          "codigoSituacao": 8,
           "permitePF": true,
           "tipo": "1",
           "uaNm": "FORTALEZA",
@@ -976,20 +982,6 @@
           "lotes": 26
         },
         {
-          "edital": "0727600/000001/2026",
-          "edle": "727600/1/2026",
-          "codigoSituacao": 11,
-          "permitePF": true,
-          "tipo": "1",
-          "uaNm": "PORTO DE VITÓRIA",
-          "orgao": "RFB",
-          "cidade": "VITÓRIA",
-          "dataInicioPropostas": "2026-04-06 08:00",
-          "dataFimPropostas": "2026-04-09 18:00",
-          "dataAberturaLances": "2026-04-10 15:00",
-          "lotes": 38
-        },
-        {
           "edital": "0517800/000001/2026",
           "edle": "517800/1/2026",
           "codigoSituacao": 11,
@@ -1204,6 +1196,20 @@
           "dataFimPropostas": "2026-04-13 21:00",
           "dataAberturaLances": "2026-04-14 10:00",
           "lotes": 260
+        },
+        {
+          "edital": "0727600/000001/2026",
+          "edle": "727600/1/2026",
+          "codigoSituacao": 12,
+          "permitePF": true,
+          "tipo": "1",
+          "uaNm": "PORTO DE VITÓRIA",
+          "orgao": "RFB",
+          "cidade": "VITÓRIA",
+          "dataInicioPropostas": "2026-04-06 08:00",
+          "dataFimPropostas": "2026-04-09 18:00",
+          "dataAberturaLances": "2026-04-10 15:00",
+          "lotes": 38
         },
         {
           "edital": "0700100/000003/2026",
