@@ -1,5 +1,5 @@
 {
-  "agora": "2026-12-10 06:13",
+  "agora": "2026-12-11 06:13",
   "situacoes": [
     {
       "situacao": 2,
@@ -34,34 +34,6 @@
           "lotes": 16
         },
         {
-          "edital": "0100100/000007/2026",
-          "edle": "100100/7/2026",
-          "codigoSituacao": 2,
-          "permitePF": false,
-          "tipo": "1",
-          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL",
-          "orgao": "RFB",
-          "cidade": "BRASÍLIA",
-          "dataInicioPropostas": "2026-12-10 08:00",
-          "dataFimPropostas": "2026-12-15 21:00",
-          "dataAberturaLances": "2026-12-16 10:30",
-          "lotes": 14
-        },
-        {
-          "edital": "0100100/000006/2026",
-          "edle": "100100/6/2026",
-          "codigoSituacao": 2,
-          "permitePF": true,
-          "tipo": "1",
-          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL",
-          "orgao": "RFB",
-          "cidade": "BRASÍLIA",
-          "dataInicioPropostas": "2026-12-10 08:00",
-          "dataFimPropostas": "2026-12-14 21:00",
-          "dataAberturaLances": "2026-12-15 10:30",
-          "lotes": 362
-        },
-        {
           "edital": "0700100/000015/2026",
           "edle": "700100/15/2026",
           "codigoSituacao": 2,
@@ -82,9 +54,43 @@
       "editaisEstaoLimitados": false,
       "lista": [
         {
+          "edital": "0100100/000007/2026",
+          "edle": "100100/7/2026",
+          "codigoSituacao": 3,
+          "permitePF": false,
+          "tipo": "1",
+          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL",
+          "orgao": "RFB",
+          "cidade": "BRASÍLIA",
+          "dataInicioPropostas": "2026-12-10 08:00",
+          "dataFimPropostas": "2026-12-15 21:00",
+          "dataAberturaLances": "2026-12-16 10:30",
+          "lotes": 14
+        },
+        {
+          "edital": "0100100/000006/2026",
+          "edle": "100100/6/2026",
+          "codigoSituacao": 3,
+          "permitePF": true,
+          "tipo": "1",
+          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL",
+          "orgao": "RFB",
+          "cidade": "BRASÍLIA",
+          "dataInicioPropostas": "2026-12-10 08:00",
+          "dataFimPropostas": "2026-12-14 21:00",
+          "dataAberturaLances": "2026-12-15 10:30",
+          "lotes": 362
+        }
+      ]
+    },
+    {
+      "situacao": 4,
+      "editaisEstaoLimitados": false,
+      "lista": [
+        {
           "edital": "0700100/000014/2026",
           "edle": "700100/14/2026",
-          "codigoSituacao": 3,
+          "codigoSituacao": 4,
           "permitePF": false,
           "tipo": "1",
           "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
