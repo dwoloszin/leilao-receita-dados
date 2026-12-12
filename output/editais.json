@@ -1,5 +1,5 @@
 {
-  "agora": "2026-12-11 06:13",
+  "agora": "2026-12-12 06:12",
   "situacoes": [
     {
       "situacao": 2,
@@ -32,20 +32,6 @@
           "dataFimPropostas": "2026-12-18 18:00",
           "dataAberturaLances": "2026-12-21 10:00",
           "lotes": 16
-        },
-        {
-          "edital": "0700100/000015/2026",
-          "edle": "700100/15/2026",
-          "codigoSituacao": 2,
-          "permitePF": false,
-          "tipo": "1",
-          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
-          "orgao": "RFB",
-          "cidade": "RIO DE JANEIRO",
-          "dataInicioPropostas": "2026-12-11 09:00",
-          "dataFimPropostas": "2026-12-14 18:00",
-          "dataAberturaLances": "2026-12-15 10:00",
-          "lotes": 1
         }
       ]
     },
@@ -80,17 +66,31 @@
           "dataFimPropostas": "2026-12-14 21:00",
           "dataAberturaLances": "2026-12-15 10:30",
           "lotes": 362
+        },
+        {
+          "edital": "0700100/000015/2026",
+          "edle": "700100/15/2026",
+          "codigoSituacao": 3,
+          "permitePF": false,
+          "tipo": "1",
+          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
+          "orgao": "RFB",
+          "cidade": "RIO DE JANEIRO",
+          "dataInicioPropostas": "2026-12-11 09:00",
+          "dataFimPropostas": "2026-12-14 18:00",
+          "dataAberturaLances": "2026-12-15 10:00",
+          "lotes": 1
         }
       ]
     },
     {
-      "situacao": 4,
-      "editaisEstaoLimitados": false,
+      "situacao": 15,
+      "editaisEstaoLimitados": true,
       "lista": [
         {
           "edital": "0700100/000014/2026",
           "edle": "700100/14/2026",
-          "codigoSituacao": 4,
+          "codigoSituacao": 15,
           "permitePF": false,
           "tipo": "1",
           "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
@@ -100,17 +100,11 @@
           "dataFimPropostas": "2026-12-10 18:00",
           "dataAberturaLances": "2026-12-11 10:00",
           "lotes": 37
-        }
-      ]
-    },
-    {
-      "situacao": 8,
-      "editaisEstaoLimitados": false,
-      "lista": [
+        },
         {
           "edital": "0317900/000004/2026",
           "edle": "317900/4/2026",
-          "codigoSituacao": 8,
+          "codigoSituacao": 15,
           "permitePF": true,
           "tipo": "1",
           "uaNm": "FORTALEZA",
@@ -120,13 +114,7 @@
           "dataFimPropostas": "2026-12-04 21:00",
           "dataAberturaLances": "2026-12-07 10:00",
           "lotes": 348
-        }
-      ]
-    },
-    {
-      "situacao": 15,
-      "editaisEstaoLimitados": true,
-      "lista": [
+        },
         {
           "edital": "0517800/000005/2026",
           "edle": "517800/5/2026",
