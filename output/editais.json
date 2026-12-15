@@ -1,5 +1,5 @@
 {
-  "agora": "2026-12-14 06:16",
+  "agora": "2026-12-15 06:13",
   "situacoes": [
     {
       "situacao": 2,
@@ -52,11 +52,17 @@
           "dataFimPropostas": "2026-12-15 21:00",
           "dataAberturaLances": "2026-12-16 10:30",
           "lotes": 14
-        },
+        }
+      ]
+    },
+    {
+      "situacao": 4,
+      "editaisEstaoLimitados": false,
+      "lista": [
         {
           "edital": "0100100/000006/2026",
           "edle": "100100/6/2026",
-          "codigoSituacao": 3,
+          "codigoSituacao": 4,
           "permitePF": true,
           "tipo": "1",
           "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL",
@@ -70,7 +76,7 @@
         {
           "edital": "0700100/000015/2026",
           "edle": "700100/15/2026",
-          "codigoSituacao": 3,
+          "codigoSituacao": 4,
           "permitePF": false,
           "tipo": "1",
           "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
