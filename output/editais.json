@@ -1,5 +1,5 @@
 {
-  "agora": "2026-12-15 06:13",
+  "agora": "2026-12-16 06:10",
   "situacoes": [
     {
       "situacao": 2,
@@ -36,13 +36,13 @@
       ]
     },
     {
-      "situacao": 3,
+      "situacao": 4,
       "editaisEstaoLimitados": false,
       "lista": [
         {
           "edital": "0100100/000007/2026",
           "edle": "100100/7/2026",
-          "codigoSituacao": 3,
+          "codigoSituacao": 4,
           "permitePF": false,
           "tipo": "1",
           "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL",
@@ -56,13 +56,13 @@
       ]
     },
     {
-      "situacao": 4,
+      "situacao": 8,
       "editaisEstaoLimitados": false,
       "lista": [
         {
           "edital": "0100100/000006/2026",
           "edle": "100100/6/2026",
-          "codigoSituacao": 4,
+          "codigoSituacao": 8,
           "permitePF": true,
           "tipo": "1",
           "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL",
@@ -76,7 +76,7 @@
         {
           "edital": "0700100/000015/2026",
           "edle": "700100/15/2026",
-          "codigoSituacao": 4,
+          "codigoSituacao": 8,
           "permitePF": false,
           "tipo": "1",
           "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
@@ -556,20 +556,6 @@
           "lotes": 35
         },
         {
-          "edital": "0800100/000009/2026",
-          "edle": "800100/9/2026",
-          "codigoSituacao": 15,
-          "permitePF": true,
-          "tipo": "1",
-          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 8ª REGIÃO FISCAL",
-          "orgao": "RFB",
-          "cidade": "SÃO PAULO",
-          "dataInicioPropostas": "2026-07-30 08:00",
-          "dataFimPropostas": "2026-08-03 20:00",
-          "dataAberturaLances": "2026-08-04 10:00",
-          "lotes": 201
-        },
-        {
           "edital": "0900100/000008/2026",
           "edle": "900100/8/2026",
           "codigoSituacao": 15,
@@ -910,6 +896,20 @@
           "dataFimPropostas": "2026-08-24 21:00",
           "dataAberturaLances": "2026-08-25 10:00",
           "lotes": 178
+        },
+        {
+          "edital": "0800100/000009/2026",
+          "edle": "800100/9/2026",
+          "codigoSituacao": 11,
+          "permitePF": true,
+          "tipo": "1",
+          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 8ª REGIÃO FISCAL",
+          "orgao": "RFB",
+          "cidade": "SÃO PAULO",
+          "dataInicioPropostas": "2026-07-30 08:00",
+          "dataFimPropostas": "2026-08-03 20:00",
+          "dataAberturaLances": "2026-08-04 10:00",
+          "lotes": 201
         },
         {
           "edital": "0200100/000001/2026",
