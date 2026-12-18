@@ -1,14 +1,14 @@
 {
-  "agora": "2026-12-16 06:10",
+  "agora": "2026-12-18 06:10",
   "situacoes": [
     {
-      "situacao": 2,
+      "situacao": 3,
       "editaisEstaoLimitados": false,
       "lista": [
         {
           "edital": "0717800/000005/2026",
           "edle": "717800/5/2026",
-          "codigoSituacao": 2,
+          "codigoSituacao": 3,
           "permitePF": false,
           "tipo": "1",
           "uaNm": "PORTO DE ITAGUAÍ",
@@ -22,7 +22,7 @@
         {
           "edital": "0700100/000016/2026",
           "edle": "700100/16/2026",
-          "codigoSituacao": 2,
+          "codigoSituacao": 3,
           "permitePF": false,
           "tipo": "1",
           "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
@@ -36,13 +36,13 @@
       ]
     },
     {
-      "situacao": 4,
+      "situacao": 8,
       "editaisEstaoLimitados": false,
       "lista": [
         {
           "edital": "0100100/000007/2026",
           "edle": "100100/7/2026",
-          "codigoSituacao": 4,
+          "codigoSituacao": 8,
           "permitePF": false,
           "tipo": "1",
           "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL",
@@ -52,13 +52,7 @@
           "dataFimPropostas": "2026-12-15 21:00",
           "dataAberturaLances": "2026-12-16 10:30",
           "lotes": 14
-        }
-      ]
-    },
-    {
-      "situacao": 8,
-      "editaisEstaoLimitados": false,
-      "lista": [
+        },
         {
           "edital": "0100100/000006/2026",
           "edle": "100100/6/2026",
@@ -612,20 +606,6 @@
           "lotes": 23
         },
         {
-          "edital": "0717600/000004/2026",
-          "edle": "717600/4/2026",
-          "codigoSituacao": 15,
-          "permitePF": false,
-          "tipo": "1",
-          "uaNm": "PORTO DO RIO DE JANEIRO",
-          "orgao": "RFB",
-          "cidade": "RIO DE JANEIRO",
-          "dataInicioPropostas": "2026-07-13 09:00",
-          "dataFimPropostas": "2026-07-15 21:00",
-          "dataAberturaLances": "2026-07-16 10:00",
-          "lotes": 40
-        },
-        {
           "edital": "0900100/000007/2026",
           "edle": "900100/7/2026",
           "codigoSituacao": 15,
@@ -1070,6 +1050,20 @@
           "dataFimPropostas": "2026-08-12 21:00",
           "dataAberturaLances": "2026-08-13 10:00",
           "lotes": 21
+        },
+        {
+          "edital": "0717600/000004/2026",
+          "edle": "717600/4/2026",
+          "codigoSituacao": 12,
+          "permitePF": false,
+          "tipo": "1",
+          "uaNm": "PORTO DO RIO DE JANEIRO",
+          "orgao": "RFB",
+          "cidade": "RIO DE JANEIRO",
+          "dataInicioPropostas": "2026-07-13 09:00",
+          "dataFimPropostas": "2026-07-15 21:00",
+          "dataAberturaLances": "2026-07-16 10:00",
+          "lotes": 40
         },
         {
           "edital": "0700100/000008/2026",
