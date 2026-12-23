@@ -1,14 +1,14 @@
 {
-  "agora": "2026-12-21 06:12",
+  "agora": "2026-12-23 06:10",
   "situacoes": [
     {
-      "situacao": 3,
+      "situacao": 8,
       "editaisEstaoLimitados": false,
       "lista": [
         {
           "edital": "0717800/000005/2026",
           "edle": "717800/5/2026",
-          "codigoSituacao": 3,
+          "codigoSituacao": 8,
           "permitePF": false,
           "tipo": "1",
           "uaNm": "PORTO DE ITAGUAÍ",
@@ -18,33 +18,7 @@
           "dataFimPropostas": "2026-12-21 18:00",
           "dataAberturaLances": "2026-12-22 14:00",
           "lotes": 32
-        }
-      ]
-    },
-    {
-      "situacao": 4,
-      "editaisEstaoLimitados": false,
-      "lista": [
-        {
-          "edital": "0700100/000016/2026",
-          "edle": "700100/16/2026",
-          "codigoSituacao": 4,
-          "permitePF": false,
-          "tipo": "1",
-          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
-          "orgao": "RFB",
-          "cidade": "RIO DE JANEIRO",
-          "dataInicioPropostas": "2026-12-17 09:00",
-          "dataFimPropostas": "2026-12-18 18:00",
-          "dataAberturaLances": "2026-12-21 10:00",
-          "lotes": 16
-        }
-      ]
-    },
-    {
-      "situacao": 8,
-      "editaisEstaoLimitados": false,
-      "lista": [
+        },
         {
           "edital": "0100100/000007/2026",
           "edle": "100100/7/2026",
@@ -72,11 +46,31 @@
           "dataFimPropostas": "2026-12-14 21:00",
           "dataAberturaLances": "2026-12-15 10:30",
           "lotes": 362
+        }
+      ]
+    },
+    {
+      "situacao": 15,
+      "editaisEstaoLimitados": true,
+      "lista": [
+        {
+          "edital": "0700100/000016/2026",
+          "edle": "700100/16/2026",
+          "codigoSituacao": 15,
+          "permitePF": false,
+          "tipo": "1",
+          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
+          "orgao": "RFB",
+          "cidade": "RIO DE JANEIRO",
+          "dataInicioPropostas": "2026-12-17 09:00",
+          "dataFimPropostas": "2026-12-18 18:00",
+          "dataAberturaLances": "2026-12-21 10:00",
+          "lotes": 16
         },
         {
           "edital": "0700100/000015/2026",
           "edle": "700100/15/2026",
-          "codigoSituacao": 8,
+          "codigoSituacao": 15,
           "permitePF": false,
           "tipo": "1",
           "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
@@ -86,13 +80,7 @@
           "dataFimPropostas": "2026-12-14 18:00",
           "dataAberturaLances": "2026-12-15 10:00",
           "lotes": 1
-        }
-      ]
-    },
-    {
-      "situacao": 15,
-      "editaisEstaoLimitados": true,
-      "lista": [
+        },
         {
           "edital": "0700100/000014/2026",
           "edle": "700100/14/2026",
@@ -598,20 +586,6 @@
           "lotes": 259
         },
         {
-          "edital": "0800100/000006/2026",
-          "edle": "800100/6/2026",
-          "codigoSituacao": 15,
-          "permitePF": true,
-          "tipo": "1",
-          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 8ª REGIÃO FISCAL",
-          "orgao": "RFB",
-          "cidade": "SÃO PAULO",
-          "dataInicioPropostas": "2026-06-22 08:00",
-          "dataFimPropostas": "2026-06-29 21:00",
-          "dataAberturaLances": "2026-06-30 10:00",
-          "lotes": 232
-        },
-        {
           "edital": "1000100/000003/2026",
           "edle": "1000100/3/2026",
           "codigoSituacao": 15,
@@ -896,6 +870,20 @@
           "dataFimPropostas": "2026-07-06 20:00",
           "dataAberturaLances": "2026-07-07 10:00",
           "lotes": 191
+        },
+        {
+          "edital": "0800100/000006/2026",
+          "edle": "800100/6/2026",
+          "codigoSituacao": 11,
+          "permitePF": true,
+          "tipo": "1",
+          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 8ª REGIÃO FISCAL",
+          "orgao": "RFB",
+          "cidade": "SÃO PAULO",
+          "dataInicioPropostas": "2026-06-22 08:00",
+          "dataFimPropostas": "2026-06-29 21:00",
+          "dataAberturaLances": "2026-06-30 10:00",
+          "lotes": 232
         },
         {
           "edital": "0317900/000002/2026",
