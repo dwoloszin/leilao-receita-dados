@@ -1,5 +1,5 @@
 {
-  "agora": "2026-12-23 06:10",
+  "agora": "2026-12-24 06:10",
   "situacoes": [
     {
       "situacao": 8,
@@ -474,20 +474,6 @@
           "lotes": 269
         },
         {
-          "edital": "0700100/000011/2026",
-          "edle": "700100/11/2026",
-          "codigoSituacao": 15,
-          "permitePF": false,
-          "tipo": "1",
-          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
-          "orgao": "RFB",
-          "cidade": "RIO DE JANEIRO",
-          "dataInicioPropostas": "2026-08-31 09:00",
-          "dataFimPropostas": "2026-09-02 18:00",
-          "dataAberturaLances": "2026-09-03 10:00",
-          "lotes": 7
-        },
-        {
           "edital": "1000100/000004/2026",
           "edle": "1000100/4/2026",
           "codigoSituacao": 15,
@@ -788,6 +774,20 @@
       "editaisEstaoLimitados": true,
       "lista": [
         {
+          "edital": "0700100/000011/2026",
+          "edle": "700100/11/2026",
+          "codigoSituacao": 11,
+          "permitePF": false,
+          "tipo": "1",
+          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
+          "orgao": "RFB",
+          "cidade": "RIO DE JANEIRO",
+          "dataInicioPropostas": "2026-08-31 09:00",
+          "dataFimPropostas": "2026-09-02 18:00",
+          "dataAberturaLances": "2026-09-03 10:00",
+          "lotes": 7
+        },
+        {
           "edital": "0727600/000002/2026",
           "edle": "727600/2/2026",
           "codigoSituacao": 11,
@@ -900,20 +900,6 @@
           "lotes": 217
         },
         {
-          "edital": "0800100/000008/2026",
-          "edle": "800100/8/2026",
-          "codigoSituacao": 11,
-          "permitePF": true,
-          "tipo": "1",
-          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 8ª REGIÃO FISCAL",
-          "orgao": "RFB",
-          "cidade": "SÃO PAULO",
-          "dataInicioPropostas": "2026-06-08 08:00",
-          "dataFimPropostas": "2026-06-12 18:00",
-          "dataAberturaLances": "2026-06-15 10:00",
-          "lotes": 207
-        },
-        {
           "edital": "0100100/000002/2026",
           "edle": "100100/2/2026",
           "codigoSituacao": 11,
@@ -940,20 +926,6 @@
           "dataFimPropostas": "2026-05-18 21:00",
           "dataAberturaLances": "2026-05-19 10:00",
           "lotes": 3
-        },
-        {
-          "edital": "0700100/000004/2026",
-          "edle": "700100/4/2026",
-          "codigoSituacao": 11,
-          "permitePF": false,
-          "tipo": "1",
-          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
-          "orgao": "RFB",
-          "cidade": "RIO DE JANEIRO",
-          "dataInicioPropostas": "2026-05-11 09:00",
-          "dataFimPropostas": "2026-05-13 18:00",
-          "dataAberturaLances": "2026-05-14 10:00",
-          "lotes": 26
         },
         {
           "edital": "0517800/000001/2026",
@@ -1116,6 +1088,20 @@
           "lotes": 41
         },
         {
+          "edital": "0800100/000008/2026",
+          "edle": "800100/8/2026",
+          "codigoSituacao": 12,
+          "permitePF": true,
+          "tipo": "1",
+          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 8ª REGIÃO FISCAL",
+          "orgao": "RFB",
+          "cidade": "SÃO PAULO",
+          "dataInicioPropostas": "2026-06-08 08:00",
+          "dataFimPropostas": "2026-06-12 18:00",
+          "dataAberturaLances": "2026-06-15 10:00",
+          "lotes": 207
+        },
+        {
           "edital": "0900100/000005/2026",
           "edle": "900100/5/2026",
           "codigoSituacao": 12,
@@ -1142,6 +1128,20 @@
           "dataFimPropostas": "2026-05-28 18:00",
           "dataAberturaLances": "2026-05-29 10:00",
           "lotes": 1
+        },
+        {
+          "edital": "0700100/000004/2026",
+          "edle": "700100/4/2026",
+          "codigoSituacao": 12,
+          "permitePF": false,
+          "tipo": "1",
+          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL",
+          "orgao": "RFB",
+          "cidade": "RIO DE JANEIRO",
+          "dataInicioPropostas": "2026-05-11 09:00",
+          "dataFimPropostas": "2026-05-13 18:00",
+          "dataAberturaLances": "2026-05-14 10:00",
+          "lotes": 26
         },
         {
           "edital": "0717600/000003/2026",
