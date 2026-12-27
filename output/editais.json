@@ -1,5 +1,5 @@
 {
-  "agora": "2026-12-26 06:08",
+  "agora": "2026-12-27 06:09",
   "situacoes": [
     {
       "situacao": 8,
@@ -940,20 +940,6 @@
           "dataFimPropostas": "2026-03-04 18:00",
           "dataAberturaLances": "2026-03-05 11:00",
           "lotes": 7
-        },
-        {
-          "edital": "0200100/000003/2025",
-          "edle": "200100/3/2025",
-          "codigoSituacao": 11,
-          "permitePF": true,
-          "tipo": "1",
-          "uaNm": "SUPERINTENDÊNCIA REGIONAL DA RECEITA FEDERAL DO BRASIL DA 2ª REGIÃO FISCAL",
-          "orgao": "RFB",
-          "cidade": "BELÉM",
-          "dataInicioPropostas": "2026-02-02 08:00",
-          "dataFimPropostas": "2026-02-09 20:00",
-          "dataAberturaLances": "2026-02-10 10:00",
-          "lotes": 200
         }
       ]
     },
