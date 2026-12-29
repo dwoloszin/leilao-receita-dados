@@ -539917,7 +539917,7 @@
   {
     "edital": "0600100/000006/2026",
     "edle": "600100/6/2026",
-    "situacao": 15,
+    "situacao": 12,
     "permitePF": true,
     "tipo": 1,
     "orgao": "Receita Federal do Brasil",
@@ -539948,7 +539948,7 @@
         "nrAtribuido": 1,
         "situacaoEdital": 0,
         "tipo": "INFORMÁTICA",
-        "situacaoLote": 8,
+        "situacaoLote": 17,
         "valorMinimo": 12000,
         "valorAvaliacao": 24000,
         "possuiImagens": true,
@@ -539959,17 +539959,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554796,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_1_554796_7b414e59c011dd7597c1427e0a5a862f.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_1_554796_7b414e59c011dd7597c1427e0a5a862f.jpg",
-            "w": 1280,
-            "h": 960,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -539986,7 +539975,7 @@
         "nrAtribuido": 2,
         "situacaoEdital": 0,
         "tipo": "ÓCULOS/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 1500,
         "valorAvaliacao": 3000,
         "possuiImagens": true,
@@ -539997,17 +539986,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554797,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_2_554797_772d1561118a1df1059aa9d61eca8b96.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_2_554797_772d1561118a1df1059aa9d61eca8b96.jpg",
-            "w": 1280,
-            "h": 960,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540024,7 +540002,7 @@
         "nrAtribuido": 3,
         "situacaoEdital": 0,
         "tipo": "ÓCULOS/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 1500,
         "valorAvaliacao": 3000,
         "possuiImagens": true,
@@ -540035,17 +540013,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554798,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_3_554798_80856d619e36bec0c5ac821db85bf24c.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_3_554798_80856d619e36bec0c5ac821db85bf24c.jpg",
-            "w": 1280,
-            "h": 960,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540062,7 +540029,7 @@
         "nrAtribuido": 4,
         "situacaoEdital": 0,
         "tipo": "ELETRÔNICO/ÁUDIO/VÍDEO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 1600,
         "valorAvaliacao": 3200,
         "possuiImagens": true,
@@ -540073,17 +540040,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554799,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_4_554799_a7ed196a2714967b09d3d5a8ce865ea5.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_4_554799_a7ed196a2714967b09d3d5a8ce865ea5.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540100,7 +540056,7 @@
         "nrAtribuido": 5,
         "situacaoEdital": 0,
         "tipo": "ELETRODOMÉSTICO",
-        "situacaoLote": 8,
+        "situacaoLote": 17,
         "valorMinimo": 800,
         "valorAvaliacao": 1600,
         "possuiImagens": true,
@@ -540111,17 +540067,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554800,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_5_554800_36dc40b84f35404c5a0c910cdc2e8fc8.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_5_554800_36dc40b84f35404c5a0c910cdc2e8fc8.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540138,7 +540083,7 @@
         "nrAtribuido": 6,
         "situacaoEdital": 0,
         "tipo": "VIDEOGAME",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 400,
         "valorAvaliacao": 800,
         "possuiImagens": true,
@@ -540149,17 +540094,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554801,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_6_554801_2fdf538b79bbab3f787e9a203b3e5b6a.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_6_554801_2fdf538b79bbab3f787e9a203b3e5b6a.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540176,7 +540110,7 @@
         "nrAtribuido": 7,
         "situacaoEdital": 0,
         "tipo": "VIDEOGAME",
-        "situacaoLote": 8,
+        "situacaoLote": 17,
         "valorMinimo": 400,
         "valorAvaliacao": 800,
         "possuiImagens": true,
@@ -540187,17 +540121,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554802,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_7_554802_6023806d033448ca3c3a97c4f7c7ba83.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_7_554802_6023806d033448ca3c3a97c4f7c7ba83.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540214,7 +540137,7 @@
         "nrAtribuido": 8,
         "situacaoEdital": 0,
         "tipo": "MÁQUINA FOTOGRÁFICA/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 3800,
         "valorAvaliacao": 7600,
         "possuiImagens": true,
@@ -540225,17 +540148,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554803,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_8_554803_231e8b9d0f4505fcab8130451440a18f.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_8_554803_231e8b9d0f4505fcab8130451440a18f.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540252,7 +540164,7 @@
         "nrAtribuido": 9,
         "situacaoEdital": 0,
         "tipo": "ELETRÔNICO/ÁUDIO/VÍDEO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 1900,
         "valorAvaliacao": 3800,
         "possuiImagens": true,
@@ -540263,17 +540175,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554804,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_9_554804_6da3b05e8bdbb1db7b6271981aff4275.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_9_554804_6da3b05e8bdbb1db7b6271981aff4275.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540290,7 +540191,7 @@
         "nrAtribuido": 10,
         "situacaoEdital": 0,
         "tipo": "ELETRÔNICO/ÁUDIO/VÍDEO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 2300,
         "valorAvaliacao": 4600,
         "possuiImagens": true,
@@ -540301,17 +540202,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554805,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_10_554805_d40468a415ebdeb5013133815c6539e4.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_10_554805_d40468a415ebdeb5013133815c6539e4.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540328,7 +540218,7 @@
         "nrAtribuido": 11,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 650,
         "valorAvaliacao": 1300,
         "possuiImagens": true,
@@ -540339,26 +540229,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554806,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_11_554806_51189160a47aa48beb06c8f4df61aa3f.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_11_554806_51189160a47aa48beb06c8f4df61aa3f.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554807,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_11_554807_4d1c970a92d6d30da0d8a96a845b946a.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_11_554807_4d1c970a92d6d30da0d8a96a845b946a.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540375,7 +540245,7 @@
         "nrAtribuido": 12,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 650,
         "valorAvaliacao": 1300,
         "possuiImagens": true,
@@ -540386,35 +540256,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554808,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_12_554808_61ca15566be91d75c40153905c69de10.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_12_554808_61ca15566be91d75c40153905c69de10.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554809,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_12_554809_fcaaf231b72119f27e57cc3d2e773cce.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_12_554809_fcaaf231b72119f27e57cc3d2e773cce.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554810,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_12_554810_44785a9dab76b37b5f9f7dd4ed5ebe69.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_12_554810_44785a9dab76b37b5f9f7dd4ed5ebe69.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540431,7 +540272,7 @@
         "nrAtribuido": 13,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 650,
         "valorAvaliacao": 1300,
         "possuiImagens": true,
@@ -540442,35 +540283,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554811,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_13_554811_497632d72121a52ca5280557952f5010.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_13_554811_497632d72121a52ca5280557952f5010.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554812,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_13_554812_82e587289bd7ccbabc1b26d9707366c7.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_13_554812_82e587289bd7ccbabc1b26d9707366c7.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554813,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_13_554813_edd5e33df11680efc7d6b404c5449eba.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_13_554813_edd5e33df11680efc7d6b404c5449eba.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540487,7 +540299,7 @@
         "nrAtribuido": 14,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 600,
         "valorAvaliacao": 1200,
         "possuiImagens": true,
@@ -540498,35 +540310,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554814,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_14_554814_bb986b6f62257fbcbedcfb65d9028795.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_14_554814_bb986b6f62257fbcbedcfb65d9028795.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554815,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_14_554815_ab018a72738190c41a3ce74de2c30b3f.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_14_554815_ab018a72738190c41a3ce74de2c30b3f.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554816,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_14_554816_2076a4cf969104f92f6ba5293de94209.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_14_554816_2076a4cf969104f92f6ba5293de94209.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540543,7 +540326,7 @@
         "nrAtribuido": 15,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 1100,
         "valorAvaliacao": 2200,
         "possuiImagens": true,
@@ -540554,35 +540337,6 @@
         "tipoEdital": 0,
         "nrAvisos": 1,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554817,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_15_554817_d8c78f5d214eb6c73685bd95e8ef956a.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_15_554817_d8c78f5d214eb6c73685bd95e8ef956a.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554818,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_15_554818_67a45b411fb91b265a40ba84d1e9a620.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_15_554818_67a45b411fb91b265a40ba84d1e9a620.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554819,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_15_554819_e509a1257fe8dead94d76c3e8b882855.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_15_554819_e509a1257fe8dead94d76c3e8b882855.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540599,7 +540353,7 @@
         "nrAtribuido": 16,
         "situacaoEdital": 0,
         "tipo": "MÁQUINA FOTOGRÁFICA/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 23400,
         "valorAvaliacao": 46800,
         "possuiImagens": true,
@@ -540610,17 +540364,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554820,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_16_554820_97c22cd886aecda8a4bc1c9f4f71a009.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_16_554820_97c22cd886aecda8a4bc1c9f4f71a009.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540637,7 +540380,7 @@
         "nrAtribuido": 17,
         "situacaoEdital": 0,
         "tipo": "MÁQUINA FOTOGRÁFICA/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 2000,
         "valorAvaliacao": 4000,
         "possuiImagens": true,
@@ -540648,35 +540391,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554821,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_17_554821_8d633991aa00300a69b4a9d15e15d740.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_17_554821_8d633991aa00300a69b4a9d15e15d740.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554822,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_17_554822_627b34f7c00a05273cb60eb8de996d96.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_17_554822_627b34f7c00a05273cb60eb8de996d96.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554823,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_17_554823_cef9b8d6beb67173f84d502b3ed18b1d.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_17_554823_cef9b8d6beb67173f84d502b3ed18b1d.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540693,7 +540407,7 @@
         "nrAtribuido": 18,
         "situacaoEdital": 0,
         "tipo": "MÁQUINA FOTOGRÁFICA/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 2000,
         "valorAvaliacao": 4000,
         "possuiImagens": true,
@@ -540704,17 +540418,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554824,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_18_554824_6c132245c3f4855501093d2c23ad0cfc.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_18_554824_6c132245c3f4855501093d2c23ad0cfc.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540731,7 +540434,7 @@
         "nrAtribuido": 19,
         "situacaoEdital": 0,
         "tipo": "MÁQUINA FOTOGRÁFICA/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 17,
         "valorMinimo": 2000,
         "valorAvaliacao": 4000,
         "possuiImagens": true,
@@ -540742,17 +540445,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554825,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_19_554825_b19342b659d4a64399a192e033f0454f.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_19_554825_b19342b659d4a64399a192e033f0454f.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540769,7 +540461,7 @@
         "nrAtribuido": 20,
         "situacaoEdital": 0,
         "tipo": "MÁQUINA FOTOGRÁFICA/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 2000,
         "valorAvaliacao": 4000,
         "possuiImagens": true,
@@ -540780,26 +540472,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554826,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_20_554826_c3996428192cda55393b03e296212e75.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_20_554826_c3996428192cda55393b03e296212e75.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554827,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_20_554827_9121f4da0e3cbfa6bda9a1f43e3e0985.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_20_554827_9121f4da0e3cbfa6bda9a1f43e3e0985.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540816,7 +540488,7 @@
         "nrAtribuido": 21,
         "situacaoEdital": 0,
         "tipo": "MÁQUINA FOTOGRÁFICA/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 17,
         "valorMinimo": 2000,
         "valorAvaliacao": 4000,
         "possuiImagens": true,
@@ -540827,17 +540499,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554828,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_21_554828_eab5d5e5f53c8d3332af68efa7bbce3d.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_21_554828_eab5d5e5f53c8d3332af68efa7bbce3d.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540854,7 +540515,7 @@
         "nrAtribuido": 22,
         "situacaoEdital": 0,
         "tipo": "MÁQUINA FOTOGRÁFICA/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 2000,
         "valorAvaliacao": 4000,
         "possuiImagens": true,
@@ -540865,17 +540526,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554829,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_22_554829_cb828f54e8d65099df28d2945d8cfea6.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_22_554829_cb828f54e8d65099df28d2945d8cfea6.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540892,7 +540542,7 @@
         "nrAtribuido": 23,
         "situacaoEdital": 0,
         "tipo": "MÁQUINA FOTOGRÁFICA/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 2000,
         "valorAvaliacao": 4000,
         "possuiImagens": true,
@@ -540903,17 +540553,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554830,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_23_554830_d5fec143cdc10aa0580dbfe2b3c74f54.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_23_554830_d5fec143cdc10aa0580dbfe2b3c74f54.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540930,7 +540569,7 @@
         "nrAtribuido": 24,
         "situacaoEdital": 0,
         "tipo": "PEÇA/ACESSÓRIO PARA VEÍCULO",
-        "situacaoLote": 8,
+        "situacaoLote": 17,
         "valorMinimo": 6500,
         "valorAvaliacao": 13000,
         "possuiImagens": true,
@@ -540941,17 +540580,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554831,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_24_554831_75687760a76f160b4cac9cfba6856712.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_24_554831_75687760a76f160b4cac9cfba6856712.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -540968,7 +540596,7 @@
         "nrAtribuido": 25,
         "situacaoEdital": 0,
         "tipo": "JOIA/PEDRA PRECIOSA",
-        "situacaoLote": 8,
+        "situacaoLote": 17,
         "valorMinimo": 36200,
         "valorAvaliacao": 72400,
         "possuiImagens": true,
@@ -540979,44 +540607,6 @@
         "tipoEdital": 0,
         "nrAvisos": 1,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 554832,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_25_554832_59ff834f81b680997e4acddf6f0dafd6.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_25_554832_59ff834f81b680997e4acddf6f0dafd6.jpg",
-            "w": 552,
-            "h": 693,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554833,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_25_554833_9f399f2be0daf01e1f8924ba25530bd1.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_25_554833_9f399f2be0daf01e1f8924ba25530bd1.jpg",
-            "w": 552,
-            "h": 350,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554834,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_25_554834_a63bb65557e7fde90fb7204c7de37f09.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_25_554834_a63bb65557e7fde90fb7204c7de37f09.jpg",
-            "w": 552,
-            "h": 710,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554835,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_25_554835_2ac1386397f3ba2ee62d638c4fa99721.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_25_554835_2ac1386397f3ba2ee62d638c4fa99721.jpg",
-            "w": 552,
-            "h": 725,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541033,7 +540623,7 @@
         "nrAtribuido": 26,
         "situacaoEdital": 0,
         "tipo": "BICICLETA/ACESSÓRIO",
-        "situacaoLote": 9,
+        "situacaoLote": 17,
         "valorMinimo": 340,
         "valorAvaliacao": 680,
         "possuiImagens": true,
@@ -541060,7 +540650,7 @@
         "nrAtribuido": 27,
         "situacaoEdital": 0,
         "tipo": "VEÍCULO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 8900,
         "valorAvaliacao": 17800,
         "possuiImagens": true,
@@ -541071,35 +540661,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553596,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_27_553596_6585a8dd140f9d33d4a6a498300b049e.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_27_553596_6585a8dd140f9d33d4a6a498300b049e.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553597,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_27_553597_980bf67836c17f57c7a99940ab60e891.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_27_553597_980bf67836c17f57c7a99940ab60e891.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553598,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_27_553598_8bba24050620872e9604b40a3654d127.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_27_553598_8bba24050620872e9604b40a3654d127.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541116,37 +540677,17 @@
         "nrAtribuido": 28,
         "situacaoEdital": 0,
         "tipo": "VEÍCULO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 21600,
         "valorAvaliacao": 36000,
         "possuiImagens": true,
-        "destaque": true,
+        "destaque": false,
         "permitePF": true,
         "permiteVisualizarFotos": false,
         "permiteManterFotos": false,
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553599,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_28_553599_9c605c428c19797227dd419c0056e809.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_28_553599_9c605c428c19797227dd419c0056e809.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": true,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553600,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_28_553600_d670eb33572af7f66909f139d728e82f.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_28_553600_d670eb33572af7f66909f139d728e82f.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541163,28 +540704,17 @@
         "nrAtribuido": 29,
         "situacaoEdital": 0,
         "tipo": "CAMINHÃO/ÔNIBUS",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 12677,
         "valorAvaliacao": 21127.5,
         "possuiImagens": true,
-        "destaque": true,
+        "destaque": false,
         "permitePF": true,
         "permiteVisualizarFotos": false,
         "permiteManterFotos": false,
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553601,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_29_553601_cbc4d15939b08ce5a002613653a74682.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_29_553601_cbc4d15939b08ce5a002613653a74682.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": true,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541201,37 +540731,17 @@
         "nrAtribuido": 30,
         "situacaoEdital": 0,
         "tipo": "VEÍCULO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 45000,
         "valorAvaliacao": 75000,
         "possuiImagens": true,
-        "destaque": true,
+        "destaque": false,
         "permitePF": true,
         "permiteVisualizarFotos": false,
         "permiteManterFotos": false,
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553602,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_30_553602_bcec8cc32bb23bc01d331c4a3ad67abf.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_30_553602_bcec8cc32bb23bc01d331c4a3ad67abf.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": true,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553603,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_30_553603_f92d561de7439395b2f07083ce95ce1d.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_30_553603_f92d561de7439395b2f07083ce95ce1d.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541248,37 +540758,17 @@
         "nrAtribuido": 31,
         "situacaoEdital": 0,
         "tipo": "VEÍCULO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 26317,
         "valorAvaliacao": 43861.04,
         "possuiImagens": true,
-        "destaque": true,
+        "destaque": false,
         "permitePF": true,
         "permiteVisualizarFotos": false,
         "permiteManterFotos": false,
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553604,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_31_553604_a24102a107b2bf721a19ee0ab99bd1c9.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_31_553604_a24102a107b2bf721a19ee0ab99bd1c9.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": true,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553605,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_31_553605_80ba7578bfd51c467f4bbe116678d536.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_31_553605_80ba7578bfd51c467f4bbe116678d536.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541295,7 +540785,7 @@
         "nrAtribuido": 32,
         "situacaoEdital": 0,
         "tipo": "AUTOMÓVEL/UTILITÁRIO",
-        "situacaoLote": 9,
+        "situacaoLote": 17,
         "valorMinimo": 10350,
         "valorAvaliacao": 17250.33,
         "possuiImagens": true,
@@ -541322,28 +540812,17 @@
         "nrAtribuido": 33,
         "situacaoEdital": 0,
         "tipo": "AUTOMÓVEL/UTILITÁRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 12750,
         "valorAvaliacao": 21250,
         "possuiImagens": true,
-        "destaque": true,
+        "destaque": false,
         "permitePF": true,
         "permiteVisualizarFotos": false,
         "permiteManterFotos": false,
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553606,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_33_553606_dc16fc9566491243b0bf81c155d020b7.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_33_553606_dc16fc9566491243b0bf81c155d020b7.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": true,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541360,7 +540839,7 @@
         "nrAtribuido": 34,
         "situacaoEdital": 0,
         "tipo": "VEÍCULO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 19314,
         "valorAvaliacao": 32190.4,
         "possuiImagens": true,
@@ -541371,17 +540850,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553607,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_34_553607_1e4ed84d35a63928741aa054415c0f7d.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_34_553607_1e4ed84d35a63928741aa054415c0f7d.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541398,7 +540866,7 @@
         "nrAtribuido": 35,
         "situacaoEdital": 0,
         "tipo": "CELULAR/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 2900,
         "valorAvaliacao": 5800,
         "possuiImagens": true,
@@ -541409,26 +540877,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553103,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_35_553103_c53eba714082d22ef295fb0e620dfb27.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_35_553103_c53eba714082d22ef295fb0e620dfb27.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553104,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_35_553104_a03ee333c46fa4c59818eaaa756dfc82.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_35_553104_a03ee333c46fa4c59818eaaa756dfc82.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541445,7 +540893,7 @@
         "nrAtribuido": 36,
         "situacaoEdital": 0,
         "tipo": "CELULAR/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 2500,
         "valorAvaliacao": 5000,
         "possuiImagens": true,
@@ -541456,26 +540904,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553105,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_36_553105_e248393f8068b776a13ab4d07b8212f9.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_36_553105_e248393f8068b776a13ab4d07b8212f9.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553106,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_36_553106_75c7b3fa4d38f7a45d0b84dab98e3610.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_36_553106_75c7b3fa4d38f7a45d0b84dab98e3610.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541492,7 +540920,7 @@
         "nrAtribuido": 37,
         "situacaoEdital": 0,
         "tipo": "ELETRÔNICO/ÁUDIO/VÍDEO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 19000,
         "valorAvaliacao": 38000,
         "possuiImagens": true,
@@ -541503,35 +540931,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553107,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_37_553107_3015bbfa98f51df24d509e91fdef2252.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_37_553107_3015bbfa98f51df24d509e91fdef2252.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553108,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_37_553108_1c5801e805a1d8f21f9db3325894ebac.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_37_553108_1c5801e805a1d8f21f9db3325894ebac.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553109,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_37_553109_aaf8c43659e7bd559a4c967dd7392c9c.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_37_553109_aaf8c43659e7bd559a4c967dd7392c9c.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541548,7 +540947,7 @@
         "nrAtribuido": 38,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 1300,
         "valorAvaliacao": 2600,
         "possuiImagens": true,
@@ -541559,17 +540958,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553110,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_38_553110_0b9499a9c3d08f19fb853e04d8437b8a.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_38_553110_0b9499a9c3d08f19fb853e04d8437b8a.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541586,7 +540974,7 @@
         "nrAtribuido": 39,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 1300,
         "valorAvaliacao": 2600,
         "possuiImagens": true,
@@ -541597,17 +540985,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553111,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_39_553111_ace2da5a33294ecc06e0d9b570b20d4e.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_39_553111_ace2da5a33294ecc06e0d9b570b20d4e.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541624,7 +541001,7 @@
         "nrAtribuido": 40,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 1300,
         "valorAvaliacao": 2600,
         "possuiImagens": true,
@@ -541635,17 +541012,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553112,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_40_553112_ed9851bc62c5358be3e23eff3445049d.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_40_553112_ed9851bc62c5358be3e23eff3445049d.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541662,7 +541028,7 @@
         "nrAtribuido": 41,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 1300,
         "valorAvaliacao": 2600,
         "possuiImagens": true,
@@ -541673,17 +541039,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553113,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_41_553113_9d4da442488350b61edaa0e8f17303bc.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_41_553113_9d4da442488350b61edaa0e8f17303bc.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541700,7 +541055,7 @@
         "nrAtribuido": 42,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 1300,
         "valorAvaliacao": 2600,
         "possuiImagens": true,
@@ -541711,17 +541066,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553114,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_42_553114_0cda8a886ff464a3c98316252436aaf7.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_42_553114_0cda8a886ff464a3c98316252436aaf7.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541738,7 +541082,7 @@
         "nrAtribuido": 43,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 1300,
         "valorAvaliacao": 2600,
         "possuiImagens": true,
@@ -541749,17 +541093,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553115,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_43_553115_24c8c1c668c1db3930e60d4feebf01a9.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_43_553115_24c8c1c668c1db3930e60d4feebf01a9.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541776,7 +541109,7 @@
         "nrAtribuido": 44,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 1300,
         "valorAvaliacao": 2600,
         "possuiImagens": true,
@@ -541787,17 +541120,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553116,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_44_553116_763229ead524093f61850cd5863ec1d0.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_44_553116_763229ead524093f61850cd5863ec1d0.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541814,7 +541136,7 @@
         "nrAtribuido": 45,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 1300,
         "valorAvaliacao": 2600,
         "possuiImagens": true,
@@ -541825,17 +541147,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553117,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_45_553117_31db210c9f4ce4208e4fad4aff619767.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_45_553117_31db210c9f4ce4208e4fad4aff619767.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541852,7 +541163,7 @@
         "nrAtribuido": 46,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 650,
         "valorAvaliacao": 1300,
         "possuiImagens": true,
@@ -541863,17 +541174,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553118,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_46_553118_d4fcf7255c95aa62cfc46a1f6ea18628.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_46_553118_d4fcf7255c95aa62cfc46a1f6ea18628.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541890,7 +541190,7 @@
         "nrAtribuido": 47,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 650,
         "valorAvaliacao": 1300,
         "possuiImagens": true,
@@ -541901,17 +541201,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553119,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_47_553119_2318e1e09e175d3b83be3fa860fcece9.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_47_553119_2318e1e09e175d3b83be3fa860fcece9.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541928,7 +541217,7 @@
         "nrAtribuido": 48,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 650,
         "valorAvaliacao": 1300,
         "possuiImagens": true,
@@ -541939,17 +541228,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553120,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_48_553120_e024ff9bae78c10dc1f8a2c6475dbbc5.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_48_553120_e024ff9bae78c10dc1f8a2c6475dbbc5.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -541966,7 +541244,7 @@
         "nrAtribuido": 49,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 3500,
         "valorAvaliacao": 7000,
         "possuiImagens": true,
@@ -541977,26 +541255,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553121,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_50_553121_959109f461d8a7efbd19d1f5abab521f.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_50_553121_959109f461d8a7efbd19d1f5abab521f.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553122,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_50_553122_3a511c2f4ee8f414c599035862d2d669.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_50_553122_3a511c2f4ee8f414c599035862d2d669.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542013,7 +541271,7 @@
         "nrAtribuido": 50,
         "situacaoEdital": 0,
         "tipo": "RELÓGIO/PARTE",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 1100,
         "valorAvaliacao": 2200,
         "possuiImagens": true,
@@ -542024,17 +541282,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553123,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_49_553123_d5bddddae303a5ee8ad67c25ee299fba.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_49_553123_d5bddddae303a5ee8ad67c25ee299fba.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542051,82 +541298,17 @@
         "nrAtribuido": 51,
         "situacaoEdital": 0,
         "tipo": "VEÍCULO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 17500,
         "valorAvaliacao": 35000,
         "possuiImagens": true,
-        "destaque": true,
+        "destaque": false,
         "permitePF": true,
         "permiteVisualizarFotos": false,
         "permiteManterFotos": false,
         "tipoEdital": 0,
         "nrAvisos": 1,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553124,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_51_553124_1392130f3f9a22bb175148a4a052349e.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_51_553124_1392130f3f9a22bb175148a4a052349e.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553125,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_51_553125_620f9cd71e8b718ca041d8ac009d303d.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_51_553125_620f9cd71e8b718ca041d8ac009d303d.jpg",
-            "w": 1599,
-            "h": 899,
-            "destaque": true,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553126,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_51_553126_381a1e9671f1c76c9f0ca125988aed90.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_51_553126_381a1e9671f1c76c9f0ca125988aed90.jpg",
-            "w": 1599,
-            "h": 899,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553127,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_51_553127_da9ae239078f5d7ebe0a06ec17fb8945.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_51_553127_da9ae239078f5d7ebe0a06ec17fb8945.jpg",
-            "w": 1599,
-            "h": 899,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553128,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_51_553128_5606d604dad20f730cc8e470560182b2.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_51_553128_5606d604dad20f730cc8e470560182b2.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553129,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_51_553129_87d240dccb86254715d120f383e27909.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_51_553129_87d240dccb86254715d120f383e27909.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553130,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_51_553130_dc6a37d68c25ea492a2957c3e32516b4.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_51_553130_dc6a37d68c25ea492a2957c3e32516b4.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542143,73 +541325,17 @@
         "nrAtribuido": 52,
         "situacaoEdital": 0,
         "tipo": "AUTOMÓVEL/UTILITÁRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 14500,
         "valorAvaliacao": 29000,
         "possuiImagens": true,
-        "destaque": true,
+        "destaque": false,
         "permitePF": true,
         "permiteVisualizarFotos": false,
         "permiteManterFotos": false,
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553131,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_52_553131_9479cc026414ec2e67b3a163a933519c.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_52_553131_9479cc026414ec2e67b3a163a933519c.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553132,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_52_553132_71dca0cdbd6380c577844dbdaeb6347b.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_52_553132_71dca0cdbd6380c577844dbdaeb6347b.jpg",
-            "w": 1599,
-            "h": 899,
-            "destaque": true,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553133,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_52_553133_108ab82c888a3c0c75ddc49e402b67f2.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_52_553133_108ab82c888a3c0c75ddc49e402b67f2.jpg",
-            "w": 1599,
-            "h": 899,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553134,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_52_553134_219ebb96c2648deded431245d20bd536.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_52_553134_219ebb96c2648deded431245d20bd536.jpg",
-            "w": 1599,
-            "h": 899,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553135,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_52_553135_b87eaf5ae4461ef1f3fe2dcd22fa4f7b.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_52_553135_b87eaf5ae4461ef1f3fe2dcd22fa4f7b.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553136,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_52_553136_29ec4ca1c5abf8b41819d0e7204412de.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_52_553136_29ec4ca1c5abf8b41819d0e7204412de.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542226,7 +541352,7 @@
         "nrAtribuido": 53,
         "situacaoEdital": 0,
         "tipo": "ELETRÔNICO/ÁUDIO/VÍDEO",
-        "situacaoLote": 7,
+        "situacaoLote": 20,
         "valorMinimo": 11000,
         "valorAvaliacao": 22000,
         "possuiImagens": true,
@@ -542237,35 +541363,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553137,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_53_553137_aefbc69a4d3bf08fec7ab8c024c9963a.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_53_553137_aefbc69a4d3bf08fec7ab8c024c9963a.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553138,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_53_553138_01d454061a4a19f1348725b386a98e8a.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_53_553138_01d454061a4a19f1348725b386a98e8a.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553139,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_53_553139_1438702c7f90b507895a8405d1807f05.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_53_553139_1438702c7f90b507895a8405d1807f05.jpg",
-            "w": 1280,
-            "h": 960,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542282,7 +541379,7 @@
         "nrAtribuido": 54,
         "situacaoEdital": 0,
         "tipo": "CELULAR/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 25000,
         "valorAvaliacao": 50000,
         "possuiImagens": true,
@@ -542293,44 +541390,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553140,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_54_553140_4f7b45bae2802da1a3e5c9769177b442.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_54_553140_4f7b45bae2802da1a3e5c9769177b442.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553141,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_54_553141_e689c7db04648755d52aa16a69d93df4.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_54_553141_e689c7db04648755d52aa16a69d93df4.jpg",
-            "w": 1280,
-            "h": 960,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553142,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_54_553142_e61a65fc3d6e600f9b4f1b46c00823a1.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_54_553142_e61a65fc3d6e600f9b4f1b46c00823a1.jpg",
-            "w": 1280,
-            "h": 960,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553143,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_54_553143_d6f960a70a90103a806eb920d02eb461.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_54_553143_d6f960a70a90103a806eb920d02eb461.jpg",
-            "w": 1280,
-            "h": 960,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542347,7 +541406,7 @@
         "nrAtribuido": 55,
         "situacaoEdital": 0,
         "tipo": "DIVERSOS",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 25000,
         "valorAvaliacao": 50000,
         "possuiImagens": true,
@@ -542358,26 +541417,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553144,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_55_553144_86a35a4e755eadc5c7c9c0387b866fc0.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_55_553144_86a35a4e755eadc5c7c9c0387b866fc0.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553145,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_55_553145_1d78d4a81555673bf18785da66b81a6e.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_55_553145_1d78d4a81555673bf18785da66b81a6e.jpg",
-            "w": 1280,
-            "h": 960,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542394,100 +541433,17 @@
         "nrAtribuido": 56,
         "situacaoEdital": 0,
         "tipo": "CAMINHÃO/ÔNIBUS",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 15000,
         "valorAvaliacao": 25000,
         "possuiImagens": true,
-        "destaque": true,
+        "destaque": false,
         "permitePF": true,
         "permiteVisualizarFotos": false,
         "permiteManterFotos": false,
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553146,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_56_553146_0d2f2b342fd8c9eaae74e3cf94007e12.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_56_553146_0d2f2b342fd8c9eaae74e3cf94007e12.jpg",
-            "w": 945,
-            "h": 1260,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553147,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_56_553147_41ff5fd57ebc35d10860ae90feaa8763.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_56_553147_41ff5fd57ebc35d10860ae90feaa8763.jpg",
-            "w": 922,
-            "h": 1229,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553148,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_56_553148_b7f1e29519f2d41368cc99a38f197f44.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_56_553148_b7f1e29519f2d41368cc99a38f197f44.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553149,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_56_553149_a115fadb1eacc76f63f57fb594f548cf.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_56_553149_a115fadb1eacc76f63f57fb594f548cf.jpg",
-            "w": 1280,
-            "h": 960,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553150,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_56_553150_6c58bcfd36e2802eb15007b881473085.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_56_553150_6c58bcfd36e2802eb15007b881473085.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553151,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_56_553151_78b7bce996eb8fe42f26afb8662e3b32.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_56_553151_78b7bce996eb8fe42f26afb8662e3b32.jpg",
-            "w": 931,
-            "h": 1242,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553152,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_56_553152_fab3b30fba1afc13ca581cbf13ee6943.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_56_553152_fab3b30fba1afc13ca581cbf13ee6943.jpg",
-            "w": 1236,
-            "h": 927,
-            "destaque": true,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553153,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_56_553153_e174ca5a749b2fcadd4ff6002c1f92a6.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_56_553153_e174ca5a749b2fcadd4ff6002c1f92a6.jpg",
-            "w": 1272,
-            "h": 954,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553154,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_56_553154_f239713628cd2f3ec434b3d42695427f.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_56_553154_f239713628cd2f3ec434b3d42695427f.jpg",
-            "w": 937,
-            "h": 1250,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542504,7 +541460,7 @@
         "nrAtribuido": 57,
         "situacaoEdital": 0,
         "tipo": "COMPONENTE ELETRÔNICO",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 150000,
         "valorAvaliacao": 300000,
         "possuiImagens": true,
@@ -542515,17 +541471,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553995,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_57_553995_9e7ef43284c8db6a4ffbe4bf38839902.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_57_553995_9e7ef43284c8db6a4ffbe4bf38839902.jpg",
-            "w": 1440,
-            "h": 1920,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542542,7 +541487,7 @@
         "nrAtribuido": 58,
         "situacaoEdital": 0,
         "tipo": "COMPONENTE ELETRÔNICO",
-        "situacaoLote": 8,
+        "situacaoLote": 20,
         "valorMinimo": 20000,
         "valorAvaliacao": 40000,
         "possuiImagens": true,
@@ -542553,17 +541498,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553996,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_58_553996_382da3b1bf011d3dd0735d278fb14c97.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_58_553996_382da3b1bf011d3dd0735d278fb14c97.jpg",
-            "w": 1440,
-            "h": 1920,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542580,7 +541514,7 @@
         "nrAtribuido": 59,
         "situacaoEdital": 0,
         "tipo": "CELULAR/ACESSÓRIO",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 120000,
         "valorAvaliacao": 240000,
         "possuiImagens": true,
@@ -542591,17 +541525,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553997,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_59_553997_fab3be468a374c1768ea528c1c8e5218.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_59_553997_fab3be468a374c1768ea528c1c8e5218.jpg",
-            "w": 1440,
-            "h": 1920,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542618,7 +541541,7 @@
         "nrAtribuido": 60,
         "situacaoEdital": 0,
         "tipo": "DIVERSOS",
-        "situacaoLote": 7,
+        "situacaoLote": 20,
         "valorMinimo": 60000,
         "valorAvaliacao": 120000,
         "possuiImagens": true,
@@ -542629,17 +541552,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553998,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_60_553998_f099ff7092802c9b62807d396f503f53.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_60_553998_f099ff7092802c9b62807d396f503f53.jpg",
-            "w": 1440,
-            "h": 1920,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542656,37 +541568,17 @@
         "nrAtribuido": 61,
         "situacaoEdital": 0,
         "tipo": "BAZAR",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 60000,
         "valorAvaliacao": 120000,
         "possuiImagens": true,
-        "destaque": true,
+        "destaque": false,
         "permitePF": false,
         "permiteVisualizarFotos": false,
         "permiteManterFotos": false,
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553999,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_61_553999_52116dcf1198f74ce373a4a812ecdb30.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_61_553999_52116dcf1198f74ce373a4a812ecdb30.jpg",
-            "w": 1440,
-            "h": 1920,
-            "destaque": true,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 554000,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_61_554000_29fedc187557c6e2fa991bc7d496d680.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_61_554000_29fedc187557c6e2fa991bc7d496d680.jpg",
-            "w": 899,
-            "h": 1599,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542703,109 +541595,17 @@
         "nrAtribuido": 62,
         "situacaoEdital": 0,
         "tipo": "DIVERSOS",
-        "situacaoLote": 7,
+        "situacaoLote": 20,
         "valorMinimo": 12500,
         "valorAvaliacao": 25000,
         "possuiImagens": true,
-        "destaque": true,
+        "destaque": false,
         "permitePF": false,
         "permiteVisualizarFotos": false,
         "permiteManterFotos": false,
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553166,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_62_553166_a144007229414e7a80e2289907d3d49b.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_62_553166_a144007229414e7a80e2289907d3d49b.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": true,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553167,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_62_553167_8ed6e3ad6ee66a5a0166f9c546ba0df3.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_62_553167_8ed6e3ad6ee66a5a0166f9c546ba0df3.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553168,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_62_553168_9f5c80bd901298cc90ffca295e9dfe39.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_62_553168_9f5c80bd901298cc90ffca295e9dfe39.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553169,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_62_553169_210cbb0109f0f96ba725d19ea734520d.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_62_553169_210cbb0109f0f96ba725d19ea734520d.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553170,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_62_553170_f60a58b1429a918ff59afe060ffa5354.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_62_553170_f60a58b1429a918ff59afe060ffa5354.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553171,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_62_553171_70c017096ee94d6fadd93d3db8c70e15.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_62_553171_70c017096ee94d6fadd93d3db8c70e15.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553172,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_62_553172_2b2f53c01322dba842c041a3e8741077.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_62_553172_2b2f53c01322dba842c041a3e8741077.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553173,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_62_553173_c71162e659a3cde12eff5d1666e9043d.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_62_553173_c71162e659a3cde12eff5d1666e9043d.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553174,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_62_553174_04355ae6e51b392b86a44efdc0a40e5f.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_62_553174_04355ae6e51b392b86a44efdc0a40e5f.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553175,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_62_553175_1043d41bbfd2dd322892b84f0c8870f1.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_62_553175_1043d41bbfd2dd322892b84f0c8870f1.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542822,7 +541622,7 @@
         "nrAtribuido": 63,
         "situacaoEdital": 0,
         "tipo": "DIVERSOS",
-        "situacaoLote": 8,
+        "situacaoLote": 10,
         "valorMinimo": 11500,
         "valorAvaliacao": 23000,
         "possuiImagens": true,
@@ -542833,107 +541633,6 @@
         "tipoEdital": 0,
         "nrAvisos": 0,
         "nrErratas": 0,
-        "imagens": [
-          {
-            "imllNrSq": 553176,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_63_553176_83831c1a2767d165f9fc50a889a33931.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_63_553176_83831c1a2767d165f9fc50a889a33931.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553177,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_63_553177_cd15a2b079309ceaee654321304fcd19.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_63_553177_cd15a2b079309ceaee654321304fcd19.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553178,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_63_553178_80ba5b59ce9a5bda47d656d8476bce84.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_63_553178_80ba5b59ce9a5bda47d656d8476bce84.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553179,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_63_553179_e69c1ba28b016213939ecfad079cf0d8.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_63_553179_e69c1ba28b016213939ecfad079cf0d8.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553180,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_63_553180_bf0ea1bcae467635bae00c81e4e1e514.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_63_553180_bf0ea1bcae467635bae00c81e4e1e514.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553181,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_63_553181_da655db1844baff0911c6616d79889aa.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_63_553181_da655db1844baff0911c6616d79889aa.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553182,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_63_553182_28e66f0103a7a17470f2ad039d46daf5.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_63_553182_28e66f0103a7a17470f2ad039d46daf5.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553183,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_63_553183_74d92897aa11190a4847589d17c83f04.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_63_553183_74d92897aa11190a4847589d17c83f04.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553184,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_63_553184_a2f3689db428bd129a24df29ab4b704f.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_63_553184_a2f3689db428bd129a24df29ab4b704f.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553185,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_63_553185_1fa875edd2b0237140135b53c2c45f5d.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_63_553185_1fa875edd2b0237140135b53c2c45f5d.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          },
-          {
-            "imllNrSq": 553186,
-            "src": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_600100_2026_6_63_553186_9b74ac636ac11746ea9d5d6fd5bfd47d.jpg",
-            "min": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/600100/6/foto_pq_600100_2026_6_63_553186_9b74ac636ac11746ea9d5d6fd5bfd47d.jpg",
-            "w": 960,
-            "h": 1280,
-            "destaque": false,
-            "selecionada": false
-          }
-        ],
         "permiteEmitirOrientacoesGru": false,
         "permiteEmitirDarf": false,
         "permiteEmitirDarfSinalComplemento": false,
@@ -542997,8 +541696,8 @@
     "txInfoGru": null,
     "numeroGuiaLicitacaoInicial": null,
     "existemLotesSemDefinicaoReaproveitamento": false,
-    "situacaoCodigo": 15,
-    "situacaoLabel": "Encerrada Sessão Pública (ata publicada)"
+    "situacaoCodigo": 12,
+    "situacaoLabel": "Homologado"
   },
   {
     "edital": "0517800/000005/2026",
